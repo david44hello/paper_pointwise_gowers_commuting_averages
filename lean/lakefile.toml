@@ -1,0 +1,20 @@
+# Copyright (C) Dave Goel 2026--now. See LICENSE.
+name = "boxGowers"
+version = "1.0.0"
+platformIndependent = true
+defaultTargets = ["BoxGowers"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "BoxGowers"
+
+[[lean_lib]]
+name = "Challenge"
