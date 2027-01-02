@@ -1,0 +1,295 @@
+version: v0.4
+project:
+  name: >-
+    Finite-Scale Box Seminorms Control Gowers Uniformity for Commuting Maps
+    (Theorems 1, 2, 4-6 and Corollary 3)
+  description: >-
+    Lean 4.37.1 formalization of all five main theorems (Theorems 1, 2, 4, 5, 6)
+    and Corollary 3 of version 1 of the paper across 24 compared declarations in
+    RegistryChallenge.lean (11 unconditional and 13 conditional on two published
+    classical theorems stated as explicit Prop hypotheses, with zero custom Lean
+    axioms). Theorem 1(a)-(b) (theorem_1_a_l2, theorem_1_a_gowers,
+    theorem_1_b_cocycle_l2, theorem_1_b_cocycle_gowers) is proved unconditionally:
+    universal finite-scale L2 and 2^(s+1)-th Gowers uniformity box-seminorm bounds
+    for commuting probability-preserving transformations and unrestricted
+    one-ratio unitary cocycle twists via the free Haar lift. Theorem 2(a)
+    (theorem_2_a_untwisted, theorem_2_a_twisted) unconditionally proves
+    quantitative O(N^(-2^(-(k-1)))) decay for bounded l-transverse phi-martingale
+    differences. Given HostKraLocalCriterion (Host-Kra 2009), Theorem 2(b)-(c)
+    (theorem_2_b_untwisted, theorem_2_b_twisted, theorem_2_c_untwisted,
+    theorem_2_c_twisted) proves pointwise reduction to F_{-infty} and the joint
+    half-space tail Pi_{half,l}(X) modulo null sets, and Corollary 3
+    (corollary_3_untwisted, corollary_3_twisted) deduces joining-free full-group
+    Pinsker factor reduction for finitely generated abelian actions. Theorem 4(a)
+    proves unconditional exactness, zero Z^2-entropy on the generating coordinate
+    partition, and order-5 non-associative loop non-isotopy for bipermutive
+    quasigroup cellular automata (theorem_4_a_quasigroup_ca), natural extension
+    reduction given Host-Kra 2009 (theorem_4_a_extension), and
+    simultaneous-nilsequence convergence for exact commuting endomorphisms given
+    Host-Kra 2009 and Leibman 2005 (theorem_4_a_exact_convergence). Theorem 4(b)
+    proves single-slot reduction on irreducible principal algebraic Z^d-actions
+    via Krull intersection and Pontryagin duality given Host-Kra 2009
+    (theorem_4_b_principal_algebraic) and simultaneous-nilsequence convergence of
+    the 2D square (T_1, T_2, T_1 T_2) on Ledrappier's three-dot system given
+    Host-Kra 2009 and Leibman 2005 (theorem_4_b_ledrappier_square). Theorem 5(a)
+    (theorem_5_a_untwisted, theorem_5_a_twisted) proves edge-cover Gowers
+    boosting for arbitrary alpha > 0 logarithmic spectral decay on Gaussian
+    Z^r-actions given Host-Kra 2009. Theorem 5(b) proves simultaneous-nilsequence
+    convergence for mixed atomic-plus-decaying Gaussian Z^r-actions given
+    Host-Kra 2009 and Leibman 2005 (theorem_5_b_mixed_gaussian) and
+    unconditionally constructs singular symmetric product probability measures
+    (0 < alpha < 1/2) giving zero Z^(d+1)-entropy and full 1D finite-partition
+    half-space tails (theorem_5_b_riesz_separation). Theorem 6(a)
+    (theorem_6_a_s0, theorem_6_a_inf) unconditionally proves fixed-weight and
+    simultaneous U^q / polynomial-phase vanishing under quantitative
+    2^(s+k)-mixing, and Theorem 6(b) (theorem_6_b_sharpness) unconditionally
+    constructs the fair Bernoulli counterexample proving sharpness of
+    l-transversality. Supporting Lemmas 7, 9, 10, 11 and Remark 8 are proved in
+    the BoxGowers library and omitted from this comparison.
+  authors: [Dave Goel]
+  license: CC-BY-NC-SA-4.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.DS, math.PR]
+  msc2020: [37A30, 37A05, 37A15, 37A35]
+sources:
+- title: "Finite-Scale Box Seminorms Control Gowers Uniformity for Commuting Maps"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25839069
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25839070
+  relationship: formalizes
+  note: >-
+    Concept DOI 10.5281/zenodo.25839069. Theorem numbers and statements follow
+    version 1 (December 31, 2026, DOI 10.5281/zenodo.25839070).
+- title: "Uniformity seminorms on l^infinity and applications"
+  authors: [Bernard Host, Bryna Kra]
+  id: 10.1007/s11854-009-0024-1
+  type: paper
+  location: https://doi.org/10.1007/s11854-009-0024-1
+  relationship: other
+  note: >-
+    J. Anal. Math. 108 (2009), 219-276, Proposition 2.2, Definition 2.3, and
+    Corollary 2.14, stated as the explicit Prop hypothesis HostKraLocalCriterion
+    and used for nilsequence conclusions in theorem_2_b_untwisted,
+    theorem_2_b_twisted, theorem_2_c_untwisted, theorem_2_c_twisted,
+    corollary_3_untwisted, corollary_3_twisted, theorem_4_a_extension,
+    theorem_4_a_exact_convergence, theorem_4_b_principal_algebraic,
+    theorem_4_b_ledrappier_square, theorem_5_a_untwisted, theorem_5_a_twisted,
+    and theorem_5_b_mixed_gaussian (plus supporting library declaration lemma_7_c
+    for r >= 2).
+- title: "Pointwise convergence of ergodic averages for polynomial sequences of translations on a nilmanifold"
+  authors: [Alexander Leibman]
+  id: 10.1017/S0143385704000215
+  type: paper
+  location: https://doi.org/10.1017/S0143385704000215
+  relationship: other
+  note: >-
+    Ergodic Theory Dynam. Systems 25 (2005), 201-213, Theorem A (Cesaro
+    convergence of basic s-step nilsequences), stated as the explicit Prop
+    hypothesis LeibmanNilsequenceConvergence and used in
+    theorem_4_a_exact_convergence, theorem_4_b_ledrappier_square, and
+    theorem_5_b_mixed_gaussian.
+related_formalizations: []
+prover:
+  name: Lean
+  version: v4.37.1
+dependencies:
+- name: mathlib
+  version: v4.37.1
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    Finite-Scale Box Seminorms Control Gowers Uniformity for Commuting Maps
+    (Theorems 1, 2, 4-6 and Corollary 3)
+  abstract: >-
+    Lean 4.37.1 formalization of Theorems 1, 2, 4, 5, 6 and Corollary 3 of
+    version 1 of the paper across 24 compared declarations (11 unconditional and
+    13 conditional on explicit Prop hypotheses representing Host-Kra 2009 and
+    Leibman 2005, with zero custom Lean axioms and no paper steps unproved).
+status:
+  scope: >-
+    RegistryChallenge.lean compares all 24 main theorem declarations covering
+    Theorems 1, 2, 4, 5, 6 and Corollary 3 of version 1 of the paper: 11 are
+    proved unconditionally from Lean's three standard axioms, and 13 are proved
+    as explicit deductions from two published classical theorems stated as Prop
+    hypotheses (HostKraLocalCriterion and LeibmanNilsequenceConvergence). Zero
+    custom Lean axioms and zero computer checks are used, and no argument of our
+    paper is assumed. Supporting Lemmas 7, 9, 10, 11 and Remark 8 (6
+    declarations) are proved in BoxGowers/Paper/Statements.lean and kept outside
+    RegistryChallenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Gemini, ChatGPT]
+    tool_setup: "Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    All 24 compared declarations match Theorems 1, 2, 4, 5, 6 and Corollary 3 of
+    version 1 of the paper with the following explicit modeling notes:
+    (1) the two cited classical theorems from the literature (Host-Kra 2009 and
+    Leibman 2005) are passed as explicit Prop hypotheses (HostKraLocalCriterion
+    and LeibmanNilsequenceConvergence) rather than proved from scratch;
+    (2) supporting Lemmas 7, 9, 10, 11 and Remark 8 are proved in the BoxGowers
+    library and omitted from the RegistryChallenge.lean comparison;
+    (3) theorem_2_c_untwisted and theorem_2_c_twisted strictly drop the paper's
+    L^2-separability hypothesis;
+    (4) theorem_4_a_quasigroup_ca proves dynEntropyZr = 0 for the proved finite
+    generating coordinate partition P_0 (mirroring the paper's proof;
+    Kolmogorov-Sinai generator invariance is not separately formalized);
+    (5) theorem_4_b_principal_algebraic works directly in the adapted coordinate
+    basis (paperIsAdaptedLaurentForm) and generalizes K from Z or F_p to any
+    countable Noetherian UFD and d + 1 >= 1; theorem_4_b_ledrappier_square does
+    not separately formalize the isomorphism between the Pontryagin dual X_Led
+    and the (F_2, +) cellular automaton natural extension from Theorem 4(a);
+    (6) theorem_5_b_mixed_gaussian starts directly from the canonical product
+    X_at x X_dec of independent atomic and decaying StationaryGaussianActions
+    (matching the standard mutually-singular Gaussian splitting recalled before
+    Theorem 5);
+    (7) internally, L^1-approximation transfers use Mathlib's maximal ergodic
+    theorem with Borel-Cantelli directly rather than full non-ergodic pointwise
+    Birkhoff convergence, yielding the exact same almost-everywhere conclusions.
+review:
+  status: machine-checked
+  reviewers: []
+  notes: "Lean's kernel and lake comparator checked the proofs."
+alignment:
+  namespace: BoxGowers.Paper
+  statements:
+  - source: "Theorem 1(a) (L2 box-seminorm bound, eq. (1.4))"
+    lean: BoxGowers.Paper.theorem_1_a_l2
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional universal finite-scale L2 bound with exact constant B_k = 2^(2^k - k - 1), uniform over |w_n| <= 1."
+  - source: "Theorem 1(a) (Gowers U^(s+1) box-seminorm bound, eq. (1.5))"
+    lean: BoxGowers.Paper.theorem_1_a_gowers
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional universal finite-scale 2^(s+1)-th Gowers moment bound with exact constant D_{k,s}."
+  - source: "Theorem 1(b) (unitary-cocycle L2 bound, eq. (1.6))"
+    lean: BoxGowers.Paper.theorem_1_b_cocycle_l2
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional one-ratio unitary cocycle L2 bound with dimension factor d^(2^k) via the free Haar lift."
+  - source: "Theorem 1(b) (unitary-cocycle Gowers bound, eq. (1.7))"
+    lean: BoxGowers.Paper.theorem_1_b_cocycle_gowers
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional one-ratio unitary cocycle 2^(s+1)-th Gowers moment bound with dimension factor d^(2^(s+k))."
+  - source: "Theorem 2(a) (untwisted martingale decay)"
+    lean: BoxGowers.Paper.theorem_2_a_untwisted
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional quantitative O(N^(-2^(-(k-1)))) decay in squared L2-norm and 2^(s+1)-th Gowers moments for bounded phi-martingale differences."
+  - source: "Theorem 2(a) (twisted martingale decay)"
+    lean: BoxGowers.Paper.theorem_2_a_twisted
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional quantitative O(N^(-2^(-(k-1)))) decay for bounded phi-martingale differences with a one-ratio unitary cocycle twist."
+  - source: "Theorem 2(b) (untwisted single-filtration tail reduction)"
+    lean: BoxGowers.Paper.theorem_2_b_untwisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Pointwise tail reduction to E[f_l | F_{-infty}] with vanishing of all U^(s+1), simultaneous nilsequences, and fixed bounded weights."
+  - source: "Theorem 2(b) (twisted single-filtration tail reduction)"
+    lean: BoxGowers.Paper.theorem_2_b_twisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Unitary-cocycle version of Theorem 2(b)."
+  - source: "Theorem 2(c) (untwisted joint half-space tail reduction)"
+    lean: BoxGowers.Paper.theorem_2_c_untwisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Pointwise reduction to the joint half-space tail Pi_{half,l}(X) modulo null sets."
+  - source: "Theorem 2(c) (twisted joint half-space tail reduction)"
+    lean: BoxGowers.Paper.theorem_2_c_twisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Unitary-cocycle version of Theorem 2(c)."
+  - source: "Corollary 3 (untwisted full-group Pinsker reduction)"
+    lean: BoxGowers.Paper.corollary_3_untwisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Joining-free full-group Pinsker reduction for finitely generated abelian actions when T_l and T_l T_m^(-1) have infinite order."
+  - source: "Corollary 3 (twisted full-group Pinsker reduction)"
+    lean: BoxGowers.Paper.corollary_3_twisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Unitary-cocycle version of Corollary 3."
+  - source: "Theorem 4(a) (natural extension reduction)"
+    lean: BoxGowers.Paper.theorem_4_a_extension
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Single-slot reduction (untwisted and unitary-cocycle twisted) on commuting extensions of natural extensions."
+  - source: "Theorem 4(a) (exact endomorphism convergence)"
+    lean: BoxGowers.Paper.theorem_4_a_exact_convergence
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009) and LeibmanNilsequenceConvergence (Leibman 2005). Simultaneous-nilsequence convergence for exact commuting endomorphisms with distinct nonzero exponents."
+  - source: "Theorem 4(a) (bipermutive quasigroup CA and order-5 loop)"
+    lean: BoxGowers.Paper.theorem_4_a_quasigroup_ca
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional proof of measure preservation, shift commutation, exactness, zero Z^2-entropy on the proved generating coordinate partition of bipermutive quasigroup CAs, and non-associative order-5 loop not isotopic to any group."
+  - source: "Theorem 4(b) (principal algebraic Z^d-actions)"
+    lean: BoxGowers.Paper.theorem_4_b_principal_algebraic
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Irreducible principal algebraic Z^d-actions in adapted Laurent form admit trivial-tail covariant filtration and single-slot extension reduction."
+  - source: "Theorem 4(b) (Ledrappier three-dot square)"
+    lean: BoxGowers.Paper.theorem_4_b_ledrappier_square
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009) and LeibmanNilsequenceConvergence (Leibman 2005). Irreducibility of 1 + u_1 + u_2, T_1 T_2-slot extension reduction, and simultaneous-nilsequence convergence of (T_1, T_2, T_1 T_2)."
+  - source: "Theorem 5(a) (untwisted Gaussian product reduction)"
+    lean: BoxGowers.Paper.theorem_5_a_untwisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Edge-cover Gowers boosting for arbitrary alpha > 0 logarithmic spectral decay (plus fixed weights for alpha > 1)."
+  - source: "Theorem 5(a) (twisted Gaussian product reduction)"
+    lean: BoxGowers.Paper.theorem_5_a_twisted
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009). Unitary-cocycle version of Theorem 5(a)."
+  - source: "Theorem 5(b) (mixed atomic-plus-decaying Gaussian convergence)"
+    lean: BoxGowers.Paper.theorem_5_b_mixed_gaussian
+    module: RegistryChallenge
+    status: proved
+    note: "Conditional on HostKraLocalCriterion (Host-Kra 2009) and LeibmanNilsequenceConvergence (Leibman 2005). Simultaneous-nilsequence convergence to the atomic Gaussian factor for pairwise distinct nonzero directions."
+  - source: "Theorem 5(b) (singular Riesz product separation witness)"
+    lean: BoxGowers.Paper.theorem_5_b_riesz_separation
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional construction of singular symmetric product probability measures sigma_dec = sigma_1^(otimes (d+1)) (0 < alpha < 1/2) giving zero Z^(d+1)-entropy Gaussian actions and full 1D finite-partition half-space tails."
+  - source: "Theorem 6(a) (s = 0 quantitative mixing)"
+    lean: BoxGowers.Paper.theorem_6_a_s0
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional quantitative 2^k-mixing criterion (beta > 2^(k-1)) yielding a.e. vanishing for every fixed bounded weight (untwisted and twisted)."
+  - source: "Theorem 6(a) (infinitely many s >= 1 quantitative mixing)"
+    lean: BoxGowers.Paper.theorem_6_a_inf
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional quantitative 2^(s+k)-mixing for infinitely many s >= 1 yielding simultaneous U^q and polynomial-phase e(P(n)) vanishing (untwisted and twisted)."
+  - source: "Theorem 6(b) (sharpness of l-transversality)"
+    lean: BoxGowers.Paper.theorem_6_b_sharpness
+    module: RegistryChallenge
+    status: proved
+    note: "Unconditional fair Bernoulli product counterexample showing sharpness of l-transversality even with trivial one-dimensional Pinsker factor Pi(T_3)."
+acknowledgements: "Written with the help of AI."
